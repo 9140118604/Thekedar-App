@@ -1,0 +1,6 @@
+{
+  "name": "Thekedaar",
+  "description": "ठेकेदारों के लिए साइट, मजदूर और पैसों के हिसाब-किताब का ऐप।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

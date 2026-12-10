@@ -1,0 +1,51 @@
+{
+  "collections": {
+    "sites": {
+      "fields": {
+        "userId": "string",
+        "name": "string",
+        "ownerName": "string",
+        "location": "string"
+      }
+    },
+    "laborers": {
+      "fields": {
+        "userId": "string",
+        "name": "string",
+        "phone": "string",
+        "dailyWage": "number",
+        "currentSiteId": "string?"
+      }
+    },
+    "attendance": {
+      "fields": {
+        "userId": "string",
+        "laborerId": "string",
+        "siteId": "string",
+        "dateString": "string",
+        "status": "string",
+        "wageAmount": "number"
+      }
+    },
+    "payments": {
+      "fields": {
+        "userId": "string",
+        "laborerId": "string?",
+        "siteId": "string?",
+        "amount": "number",
+        "type": "string",
+        "date": "timestamp"
+      }
+    },
+    "subscriptions": {
+      "fields": {
+        "userId": "string",
+        "registrationDate": "timestamp",
+        "subscriptionEndDate": "timestamp",
+        "status": "string",
+        "lastPaymentDate": "timestamp?",
+        "planType": "string"
+      }
+    }
+  }
+}

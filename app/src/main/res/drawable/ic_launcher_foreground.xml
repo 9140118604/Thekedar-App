@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="27"
+        android:translateY="27">
+        <!-- Modern Abstract T (for Thekedaar) shaped like a construction crane / structure -->
+        <!-- Golden Vertical Bar -->
+        <path
+            android:fillColor="#FFD700"
+            android:pathData="M22,10h10v34h-10z" />
+        <!-- Golden Horizontal Bar with slanted edge -->
+        <path
+            android:fillColor="#FFD700"
+            android:pathData="M10,10h34v8h-34z" />
+        <!-- White accent line for depth -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M22,10l4,4v30l-4,-4z"
+            android:fillAlpha="0.3" />
+        <!-- Bottom dot / foundation -->
+        <path
+            android:fillColor="#FFD700"
+            android:pathData="M22,46h10v4h-10z" />
+    </group>
+</vector>
